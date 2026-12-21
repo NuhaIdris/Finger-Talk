@@ -64,14 +64,14 @@ Explore the application's interfaces and follow the user journey from the welcom
 ![Welcome Screen1](screenshots/welcome1.png)
 ![Welcome Screen2](screenshots/welcome2.png)
 
-### 2. 🏠 Home Screen
-![Home Screen](screenshots/home.png)
+### 2. 📝 Sign Up Screen
+![Sign Up Screen](screenshots/signup.png)
 
 ### 3. 🔐 Login Screen
 ![Login Screen](screenshots/login.png)
 
-### 4. 📝 Sign Up Screen
-![Sign Up Screen](screenshots/signup.png)
+### 4. 🏠 Home Screen
+![Home Screen](screenshots/home.png)
 
 ### 5. 🔤 Letters Learning
 ![Letters Learning](screenshots/letters.png)
